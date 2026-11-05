@@ -35,7 +35,7 @@ Captura de juego
 
 ## Arquitectura de Scripts
 
-*       *   AnimatedSpriteRenderer.cs : gestiona la reproducción de animaciones 2D
+    *   AnimatedSpriteRenderer.cs : gestiona la reproducción de animaciones 2D
     *   BombController.cs : gestiona la mecánica completa de colocación, detonación y daño de las bombas
     *   Destructible.cs :maneja el comportamiento visual final de un bloque al ser destruido y la lógica para generar objetos o recompensas (power-ups) en su lugar.
     *   Explosion.cs : controla la apariencia visual, la orientación y la duración de cada segmento individual del fuego generado por una bomba.
@@ -44,7 +44,7 @@ Captura de juego
     *   MovementController.cs :Controla el movimiento direccional del jugador, la gestión de sus animaciones según hacia dónde camina y la secuencia que ocurre cuando es alcanzado por una explosión
 
 ## Objetos Recolectables (Power-ups)
-*       *   ExtraBomb : para poder poner más bombas a la vez
+    *   ExtraBomb : para poder poner más bombas a la vez
     *   BlastRadius :para que el fuego llegue más lejos
     *   SpeedIncrease: para moverse más rápido
 
